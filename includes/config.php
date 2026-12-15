@@ -15,13 +15,13 @@ if (defined('CAMPUS_VOICE_CONFIG_LOADED')) {
 define('CAMPUS_VOICE_CONFIG_LOADED', true);
 
 // Database Configuration
-define('DB_HOST', '38.242.241.148');
-define('DB_USER', 'mysql');
-define('DB_PASS', '3Ib0gaJSlqdHPsEyXCu4IeEThPIs2KpIDtxaxsCxmdPQ8NXWS79Iwh80gWBFlf6F');
-define('DB_PORT', 5432);
+define('DB_HOST', getenv('DB_HOST') ?: '');
+define('DB_USER', getenv('DB_USER') ?: '');
+define('DB_PASS', getenv('DB_PASS') ?: '');
+define('DB_PORT', (int)(getenv('DB_PORT') ?: 5432));
 
 // Database Name
-define('DB_NAME', 'default');
+define('DB_NAME', getenv('DB_NAME') ?: '');
 
 
 
